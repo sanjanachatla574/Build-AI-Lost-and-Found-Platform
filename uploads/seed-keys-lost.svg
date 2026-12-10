@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+      <rect width="400" height="300" fill="#f8fafc"/>
+      <circle cx="160" cy="120" r="36" fill="none" stroke="#64748b" stroke-width="8"/>
+      <rect x="188" y="114" width="115" height="14" rx="4" fill="#94a3b8"/>
+      <rect x="255" y="128" width="12" height="22" fill="#94a3b8"/>
+      <rect x="278" y="128" width="12" height="16" fill="#94a3b8"/>
+      <rect x="105" y="158" width="66" height="90" rx="12" fill="#0d9488"/>
+      <text x="116" y="208" font-family="sans-serif" font-size="13" fill="#ffffff">TAG</text>
+    </svg>
